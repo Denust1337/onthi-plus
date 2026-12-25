@@ -1,0 +1,11 @@
+# Hệ điều hành / trình soạn thảo
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/
+
+# Thư mục cài đặt / build (không dùng trong dự án này)
+node_modules/
+dist/
